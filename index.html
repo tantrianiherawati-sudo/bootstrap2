@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tantri Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <style>
+        /* Mengatur latar belakang halaman utama dengan warna F7F1DE */
+        body {
+            background-color: #F7F1DE; /* Creamy Off-White */
+        }
+
+        /* Definisi Warna Kustom */
+        .color-primary { color: #C4A484 !important; } /* Coklat/Tan */
+        .bg-primary-custom { background-color: #C4A484 !important; } /* Coklat/Tan untuk blok About Us */
+        .bg-highlight-custom { background-color: #D2DCB6 !important; } /* Pale Olive/Sage untuk highlight */
+        .bg-light-custom { background-color: #F7F1DE !important; } /* Creamy Off-White */
+        
+        /* Gaya Tombol Kustom (menggunakan warna C4A484) */
+        .btn-custom {
+            background-color: #C4A484;
+            border-color: #C4A484;
+            color: white;
+        }
+        .btn-custom:hover {
+            background-color: #a88d73; /* Warna sedikit lebih gelap saat dihover */
+            border-color: #a88d73;
+            color: white;
+        }
+
+        /* Styling khusus untuk Hero Section */
+        .hero-section {
+            height: 400px;
+            /* Mengganti placeholder dengan gambar Anda */
+            background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('bg2.jpeg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container my-5 bg-light-custom p-4 shadow-sm">
+        <nav class="d-flex justify-content-between align-items-center mb-4 p-2">
+            <h4 class="color-primary">MyPage</h4>
+            <div class="d-flex gap-3">
+                <a href="#" class="text-decoration-none text-dark">HOME</a>
+                <a href="#" class="text-decoration-none text-dark">ABOUT ME</a>
+                </div>
+        </nav>
+        
+        <hr>
+        
+        <section class="row mb-5">
+            <div class="col-12 hero-section p-5 rounded-3">
+                <h1 class="mt-5 display-4">Hi, I’m Hera</h1>
+                <p class="lead">A Creative Front-End Developer & UI/UX Enthusiast</p>
+                <div class="mt-4">
+                    <button class="btn btn-custom">View My Projects</button>
+                </div>
+            </div>
+        </section>
+
+        <h2 class="text-center mb-4">What I Do</h2>
+        <section class="row text-center mb-5 gx-5">
+            <div class="col-md-4">
+                <div class="p-4 bg-highlight-custom rounded-3">
+                    <i class="bi bi-gear fs-1 color-primary"></i>
+                    <h5>Web Development</h5>
+                    <p>Creating responsive websites using HTML, CSS, JavaScript, and Bootstrap.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-4 bg-highlight-custom rounded-3">
+                    <i class="bi bi-clock fs-1 color-primary"></i>
+                    <h5>Creative Projects</h5>
+                    <p>Turning ideas into visual digital work, including personal branding and layouts.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-4 bg-highlight-custom rounded-3">
+                    <i class="bi bi-pencil fs-1 color-primary"></i>
+                    <h5>UI/UX Design</h5>
+                    <p>Designing clean and modern interfaces that focus on user experience.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="row mb-5 align-items-center">
+            <div class="col-md-6">
+                <img src="bg1.jpeg" class="img-fluid rounded-3 shadow-lg" alt="Person">
+            </div>
+
+            <div class="col-md-6 p-4">
+                <div class="bg-primary-custom text-white p-4 rounded-3" style="min-height: 200px;">
+                    <h2 class="mb-3">About me</h2>
+                    <p>
+Hi! I’m Tantri Herawati — a vocational high school student majoring in Software Engineering.
+I’m passionate about technology, especially in front-end web development and UI/UX design.
+I love exploring how creative design and functional development can work together to build
+beautiful and user-friendly digital experiences.
+
+Outside of coding, I enjoy playing Mobile Legends, listening to K-Pop music, and watching fantasy
+movies — especially Harry Potter! These hobbies inspire my creativity and help me stay balanced
+between studying and doing projects.
+
+I’m always excited to learn new things, collaborate, and build projects that grow my skills.
+Let’s create something amazing together!
+</p>
+                    <button class="btn btn-custom mt-3">More about me
+</button>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+</body>
+</html>
